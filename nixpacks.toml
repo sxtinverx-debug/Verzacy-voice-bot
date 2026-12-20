@@ -1,0 +1,3 @@
+# Railway build config (ไม่ต้องใช้ Tesseract เหมือนบอทร้านค้า)
+[variables]
+NIXPACKS_PYTHON_VERSION = "3.12"
